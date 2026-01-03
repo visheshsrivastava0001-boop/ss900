@@ -38,7 +38,10 @@ body{
   margin-bottom: 10px;
   font-size: 16px;
 }
-
+.card{
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
 /* Mobile Responsive */
 @media (max-width: 768px){
   .slider-img{
